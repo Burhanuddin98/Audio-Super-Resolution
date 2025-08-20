@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/
+# Mac/Win
+.DS_Store
+Thumbs.db
+
+# Audio & temp
+*.wav
+*.mp3
+*.flac
+*.ogg
+tmp/

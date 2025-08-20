@@ -1,0 +1,6 @@
+streamlit>=1.36
+torch>=2.2
+librosa>=0.10.1
+soundfile>=0.12
+numpy>=1.26
+plotly>=5.20
